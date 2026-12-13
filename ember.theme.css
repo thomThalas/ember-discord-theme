@@ -80,7 +80,7 @@
   --mention-background: var(--ember-coral-light);
   --mention-foreground: var(--ember-light-bg);
   --background-brand: var(--ember-coral);
-
+  --bd-brand: var(--ember-coral);
 }
 
 
