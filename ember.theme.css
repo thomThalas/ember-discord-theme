@@ -1,0 +1,119 @@
+/**
+  * @name ember
+  * @author GyratingCat
+  * @version 0.0.0
+  * @description This is a description
+*/
+
+
+:root {
+  --ember-bg: #1c1b19;
+  --ember-fg: #d8d0c0;
+  --ember-soft-bg: #242320;
+  --ember-soft-fg: #d8d0c0;
+  --ember-light-bg: #e6dac4;
+  --ember-text: #d8d0c0;
+
+  --ember-coral-selected: color-mix(in hsl, var(--ember-bg) 100%, var(--ember-coral) 20%);
+  --ember-coral-hover: color-mix(in hsl, var(--ember-bg) 100%, var(--ember-coral) 7%);
+
+  --ember-coral: #e08060;
+  --ember-orange: #c09058;
+  --ember-gold: #c8b468;
+  --ember-olive: #8a9868;
+  --ember-sage: #80a090;
+  --ember-steel: #7890a0;
+  --ember-rose: #b07878;
+  --ember-mauve: #988090;
+
+
+  --ember-coral-light: #b84c30;
+  --ember-orange-light: #946030;
+  --ember-gold-light: #7a6820;
+  --ember-olive-light: #4a6830;
+  --ember-sage-light: #386858;
+  --ember-steel-light: #3a6080;
+  --ember-rose-light: #905050;
+  --ember-mauve-light: #706070;
+}
+
+:root,
+.theme-dark{
+  --control-critical-primary-background-default: var(--ember-coral);
+
+  --background-base-lowest: var(--ember-bg);
+  --channels-default: var(--ember-text);
+  --opacity-red-12: var(--ember-coral);
+  --icon-subtle: var(--ember-text);
+  --background-gradient-highest: var(--ember-soft-bg);
+  --background-gradient-high: var(--ember-soft-bg);
+  --text-feedback-positive: var(--ember-olive);
+
+  /* --interactive-background-selected: var(--ember-coral-light); */
+  --interactive-background-selected: var(--ember-coral-selected);
+
+  --white: var(--ember-text);
+  --background-base-lower: var(--ember-soft-bg);
+  /* --background-gradient-app-frame: var(--ember-bg) */
+  /* --background-gradient-lower: var(--ember-bg) */
+
+  --background-base-low: var(--ember-bg);
+  --background-gradient-app-frame: var(--ember-bg);
+  --background-gradient-chat: var(--ember-bg);
+
+  /* --background-tertiary: #ff0000; */
+  --chat-background-default: var(--ember-bg);
+  --background-primary: var(--ember-bg);
+  --custom-message-content-color: var(--ember-text);
+  --interactive-text-active: var(--ember-coral);
+  --message-background-hover: var(--ember-coral-hover);
+  --background-surface-high: var(--ember-soft-bg);
+  --control-primary-text-default: var(--ember-text);
+  --control-primary-background-default: var(--ember-coral-light);
+  --user-profile-overlay-background: var(--ember-bg);
+  --background-surface-highest: var(--ember-bg);
+  --text-default: var(--ember-text);
+  --text-strong: var(--ember-text);
+  --control-overlay-primary-background-default: var(--ember-coral);
+  --background-surface-higher: var(--ember-bg);
+  --mention-background: var(--ember-coral-light);
+  --mention-foreground: var(--ember-light-bg);
+  --background-brand: var(--ember-coral);
+
+}
+
+
+a[tabindex="0"] > div > div.name_TNyK-N > span {
+  color: var(--ember-coral);
+}
+
+rect[mask="url(#svg-mask-status-online)"],
+rect[mask="url(#_r_i6_)"],
+rect[mask="url(#_r_r7_)"],
+rect[mask="url(#svg-mask-status-online-mobile)"],
+rect[mask="url(#_r_qs_)"]
+ {
+  fill: var(--ember-coral);
+}
+
+div.status_PlwcO5 {
+  background-color: var(--ember-coral);
+}
+
+.item__o8_Xq, .visible__o8_Xq {
+  background-color: var(--ember-coral);
+}
+
+/* unread_TNyK-N unreadImportant_TNyK-N { */
+/*   background-color: var(--ember-coral); */
+/* } */
+
+
+/* .pointerEvents_XpIUHy { */
+/*   fill: var(--ember-coral); */
+/* } */
+
+
+
+
+
