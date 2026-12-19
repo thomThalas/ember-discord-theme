@@ -9,11 +9,13 @@
 
 :root {
   --ember-bg: #1c1b19;
-  --ember-fg: #d8d0c0;
+  /* --ember-fg: #d8d0c0; */
   --ember-soft-bg: #242320;
-  --ember-soft-fg: #d8d0c0;
+  /* --ember-soft-fg: #d8d0c0; */
   --ember-light-bg: #e6dac4;
   --ember-text: #d8d0c0;
+  --ember-text-muted: #c7bca5;
+  --ember-link: #e08060;
 
   --ember-coral-selected: color-mix(in hsl, var(--ember-bg) 100%, var(--ember-coral) 20%);
   --ember-coral-hover: color-mix(in hsl, var(--ember-bg) 100%, var(--ember-coral) 7%);
@@ -81,6 +83,9 @@
   --mention-foreground: var(--ember-light-bg);
   --background-brand: var(--ember-coral);
   --bd-brand: var(--ember-coral);
+  --text-code: var(--ember-text);
+  --text-muted: var(--ember-text-muted);
+  --text-link: var(--ember-link);
 }
 
 
