@@ -99,6 +99,8 @@
   --reaction-border-reacted-default: var(--ember-coral);
   --reaction-background-reacted-default: var(--ember-rose-transparent);
   --status-speaking: var(--ember-coral);
+  --status-positive: var(--ember-coral);
+  /* --green-360: var(--ebmer-coral); */
 }
 
 
