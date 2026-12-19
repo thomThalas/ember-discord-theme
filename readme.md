@@ -8,6 +8,9 @@
 
 **Warning**: Light theme currently breaks ember theme so you should have your discord theme on either Ash, Dark or Onyx. (I would recommend Ash or Dark)
 
+# Screenshot(s)
+![dark_theme](screenshots/dark_theme.png)
+
 # Todo
 | Themes | working | complete |
 | --- | --- | --- |
