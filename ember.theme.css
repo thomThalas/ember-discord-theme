@@ -20,6 +20,8 @@
   --ember-coral-selected: color-mix(in hsl, var(--ember-bg) 100%, var(--ember-coral) 20%);
   --ember-coral-hover: color-mix(in hsl, var(--ember-bg) 100%, var(--ember-coral) 7%);
 
+  --ember-rose-transparent: #90505055;
+
   --ember-coral: #e08060;
   --ember-orange: #c09058;
   --ember-gold: #c8b468;
@@ -83,10 +85,20 @@
   --mention-foreground: var(--ember-light-bg);
   --background-brand: var(--ember-coral);
   --bd-brand: var(--ember-coral);
+
   --text-code: var(--ember-text);
+  --text-code-string: var(--ember-olive);
+  --text-code-title: var(--ember-steel);
+  --text-code-keyword: var(--ember-coral);
+  --text-code-variable: var(--ember-text);
+  --background-code: var(--ember-bg);
+
   --text-muted: var(--ember-text-muted);
   --text-link: var(--ember-link);
   --badge-notification-background: var(--ember-coral);
+  --reaction-border-reacted-default: var(--ember-coral);
+  --reaction-background-reacted-default: var(--ember-rose-transparent);
+  --status-speaking: var(--ember-coral);
 }
 
 
@@ -98,8 +110,9 @@ rect[mask="url(#svg-mask-status-online)"],
 rect[mask="url(#_r_i6_)"],
 rect[mask="url(#_r_r7_)"],
 rect[mask="url(#svg-mask-status-online-mobile)"],
-rect[mask="url(#_r_qs_)"]
- {
+rect[mask="url(#_r_qs_)"],
+rect[mask="url(#_r_cf0_)"]
+{
   fill: var(--ember-coral);
 }
 
