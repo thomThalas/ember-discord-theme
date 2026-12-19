@@ -4,7 +4,7 @@
 
 <h1 align="center">Discord Ember Theme</h1>
 
-<p align="center">A nice calm theme based on <a href="https://embertheme.com/">Ember Theme</a> | <a href="https://github.com/ember-theme">Github</a></p>
+<p align="center">An ivory text on warm graphite theme made for <a href="https://betterdiscord.app/">Better Discord</a> based on <a href="https://embertheme.com/">Ember Theme.</a></p>
 
 **Warning**: Light theme currently breaks ember theme so you should have your discord theme on either Ash, Dark or Onyx. (I would recommend Ash or Dark)
 
