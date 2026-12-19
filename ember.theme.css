@@ -101,6 +101,13 @@
   --status-speaking: var(--ember-coral);
   --status-positive: var(--ember-coral);
   /* --green-360: var(--ebmer-coral); */
+  /* --custom-poll-style-vote-percentage: var(--ember-coral); */
+  --polls-victor-fill: var(--ember-coral);
+  --control-connected-background-default: var(--ember-coral);
+  --custom-poll-style-vote-percentage: var(--ember-coral);
+  --polls-voted-fill: var(--ember-coral);
+  --custom-poll-style-border: var(--ember-coral);
+  --control-brand-foreground: var(--ember-coral);
 }
 
 
