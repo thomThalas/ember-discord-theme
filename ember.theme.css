@@ -86,6 +86,7 @@
   --text-code: var(--ember-text);
   --text-muted: var(--ember-text-muted);
   --text-link: var(--ember-link);
+  --badge-notification-background: var(--ember-coral);
 }
 
 
