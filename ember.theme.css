@@ -111,10 +111,19 @@
 }
 
 
+/* Plugin and Theme buttons */
+.bd-button.bd-button-filled.bd-addon-button {
+  background-color: #ff0000;
+}
+
+/*TODO find another way to do this. This is buggy af.*/
+/* Selected channel */
 a[tabindex="0"] > div > div.name_TNyK-N > span {
   color: var(--ember-coral);
 }
 
+/*TODO this is a horrible implementation but can't find another way*/
+/* Online status circle */
 rect[mask="url(#svg-mask-status-online)"],
 rect[mask="url(#_r_i6_)"],
 rect[mask="url(#_r_r7_)"],
@@ -126,24 +135,14 @@ rect[mask="url(#_r_79q_)"]
   fill: var(--ember-coral);
 }
 
+
+/* Online status circle */
 div.status_PlwcO5 {
   background-color: var(--ember-coral);
 }
 
+/* Online status circle */
 .item__o8_Xq, .visible__o8_Xq {
   background-color: var(--ember-coral);
 }
-
-/* unread_TNyK-N unreadImportant_TNyK-N { */
-/*   background-color: var(--ember-coral); */
-/* } */
-
-
-/* .pointerEvents_XpIUHy { */
-/*   fill: var(--ember-coral); */
-/* } */
-
-
-
-
 
