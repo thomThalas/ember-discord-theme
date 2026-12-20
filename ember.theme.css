@@ -113,7 +113,7 @@
 
 /* Plugin and Theme buttons */
 .bd-button.bd-button-filled.bd-addon-button {
-  background-color: #ff0000;
+  background-color: var(--ember-light-bg);
 }
 
 /*TODO find another way to do this. This is buggy af.*/
